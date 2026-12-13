@@ -17,7 +17,7 @@ jobs:
         options: --health-cmd pg_isready --health-interval 2s --health-retries 30
     steps:
       - uses: actions/checkout@v4
-        with: { repository: ${{ env.UPSTREAM }}, ref: ${{ env.SHA }}, persist-credentials: false }
+        with: { repository: BigOleHealz/crowd-sourced-game, ref: f687cbec65ab1145c5e5e0609d86f555eae34cae, persist-credentials: false }
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: npm ci
@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-        with: { repository: ${{ env.UPSTREAM }}, ref: ${{ env.SHA }}, persist-credentials: false }
+        with: { repository: BigOleHealz/crowd-sourced-game, ref: f687cbec65ab1145c5e5e0609d86f555eae34cae, persist-credentials: false }
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - run: npm ci
